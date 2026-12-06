@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><style>
+.t{font: bold 28px Arial;fill:#172033}.h{font:bold 20px Arial;fill:#172033}.p{font:17px Arial;fill:#334155}.s{font:14px Arial;fill:#475569}
+.box{fill:#fff;stroke:#64748b;stroke-width:2;rx:16}.blue{fill:#eaf2ff;stroke:#2563eb}.green{fill:#e9f8ef;stroke:#16834a}.dark{fill:#172033;stroke:#172033}
+.arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#a)}
+</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#475569"/></marker></defs>
+<rect width="1200" height="760" fill="#f8fafc"/><text x="60" y="62" class="t">Architecture générale de Coolify</text>
+<rect x="60" y="120" width="250" height="130" class="box blue"/><text x="185" y="165" text-anchor="middle" class="h">Développeur</text><text x="185" y="198" text-anchor="middle" class="p">Git push / navigateur</text>
+<rect x="430" y="105" width="330" height="175" class="box blue"/><text x="595" y="150" text-anchor="middle" class="h">Instance Coolify</text><text x="595" y="185" text-anchor="middle" class="p">Dashboard • API • configuration</text><text x="595" y="216" text-anchor="middle" class="s">Plan de contrôle</text>
+<path d="M310 185 H430" class="arrow"/><text x="370" y="165" text-anchor="middle" class="s">Git / HTTPS</text>
+<rect x="850" y="105" width="290" height="175" class="box"/><text x="995" y="150" text-anchor="middle" class="h">Fournisseur Git</text><text x="995" y="185" text-anchor="middle" class="p">GitHub / GitLab</text><text x="995" y="216" text-anchor="middle" class="s">Dépôt source</text>
+<path d="M850 190 H760" class="arrow"/><text x="805" y="170" text-anchor="middle" class="s">Webhook / clone</text>
+<rect x="120" y="380" width="960" height="310" class="box green"/><text x="600" y="425" text-anchor="middle" class="h">VPS / serveur d'exécution</text><text x="600" y="455" text-anchor="middle" class="s">Docker Engine + réseaux + volumes</text>
+<rect x="175" y="500" width="230" height="135" class="box"/><text x="290" y="540" text-anchor="middle" class="h">Proxy</text><text x="290" y="575" text-anchor="middle" class="p">HTTP / HTTPS</text><text x="290" y="605" text-anchor="middle" class="s">Routage des domaines</text>
+<rect x="485" y="500" width="230" height="135" class="box"/><text x="600" y="540" text-anchor="middle" class="h">Applications</text><text x="600" y="575" text-anchor="middle" class="p">Frontend / API</text><text x="600" y="605" text-anchor="middle" class="s">Conteneurs Docker</text>
+<rect x="795" y="500" width="230" height="135" class="box"/><text x="910" y="540" text-anchor="middle" class="h">Données</text><text x="910" y="575" text-anchor="middle" class="p">PostgreSQL / Redis</text><text x="910" y="605" text-anchor="middle" class="s">Volumes persistants</text>
+<path d="M595 280 V340 H600 V380" class="arrow"/><text x="620" y="330" class="s">SSH / orchestration</text>
+<path d="M405 565 H485" class="arrow"/><path d="M715 565 H795" class="arrow"/>
+<text x="600" y="730" text-anchor="middle" class="s">Coolify orchestre ; Docker exécute les workloads sur le serveur sélectionné.</text></svg>
